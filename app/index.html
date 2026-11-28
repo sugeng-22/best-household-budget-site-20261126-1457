@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tallyhouse — the household budget, kept properly</title>
+<meta name="description" content="Tallyhouse is a household budget site that runs entirely in your browser: a ledger, category budgets, savings goals and a six-month view of the house's money.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-head">
+  <a class="brand" href="#/dashboard">
+    <span class="brand-mark" aria-hidden="true">T</span>
+    <span class="brand-text">Tallyhouse<small>the house books, kept properly</small></span>
+  </a>
+  <nav class="site-nav" aria-label="Sections">
+    <a href="#/dashboard" data-route="dashboard">Dashboard</a>
+    <a href="#/ledger" data-route="ledger">Ledger</a>
+    <a href="#/budgets" data-route="budgets">Budgets</a>
+    <a href="#/goals" data-route="goals">Goals</a>
+    <a href="#/insights" data-route="insights">Insights</a>
+  </nav>
+</header>
+
+<main id="view" class="view"></main>
+
+<footer class="site-foot">
+  <p><strong>Tallyhouse</strong> runs entirely in this browser. The ledger lives in local storage on this machine — nothing is uploaded, nothing is tracked, and the sample household you start with is yours to edit or clear.</p>
+  <p>
+    <button class="btn btn-small" data-action="reset-data">Restore the sample household</button>
+    <span class="foot-note">Six months of sample entries (June–November 2026) come preloaded so every page has real figures from the first visit.</span>
+  </p>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
